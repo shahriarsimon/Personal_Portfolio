@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#bg1)"/>
+  <circle cx="520" cy="60" r="70" fill="#ddd6fe" opacity="0.5"/>
+  <circle cx="80" cy="300" r="85" fill="#ddd6fe" opacity="0.4"/>
+  <circle cx="300" cy="150" r="92" fill="#ffffff" stroke="#8b5cf6" stroke-width="5"/>
+  <path d="M300 208 L300 112" stroke="#6d28d9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M300 172 C258 172 242 135 264 110 C295 122 300 152 300 172 Z" fill="#7c3aed"/>
+  <path d="M300 150 C342 150 358 113 336 88 C305 100 300 130 300 150 Z" fill="#a78bfa"/>
+  <rect x="175" y="272" width="250" height="42" rx="21" fill="#7c3aed"/>
+  <text x="300" y="299" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="19" font-weight="bold">Agro Assistant</text>
+</svg>
